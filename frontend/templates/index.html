@@ -1,0 +1,113 @@
+@'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignAI Zimbabwe | Bridging Communication</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-icon">S</span>
+            <span>SignAI <strong>Zimbabwe</strong></span>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Our Features</a>
+            <a href="#about">About</a>
+        </nav>
+        <a href="#features" class="nav-button">Get Started</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">AI • INCLUSION • COMMUNICATION</span>
+                <h1>Bridging Communication.<br><span>Empowering Everyone.</span></h1>
+                <p>
+                    SignAI Zimbabwe is an AI-powered initiative to support
+                    Zimbabwean Sign Language communication, learning and accessibility.
+                    We are building technology to bring people closer together.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#features" class="primary-button">Explore SignAI</a>
+                    <a href="#about" class="secondary-button">Discover Our Vision</a>
+                </div>
+                <div class="hero-note">
+                    <span class="status-dot"></span>
+                    Building a more inclusive digital Zimbabwe
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-circle">
+                    <div class="hand-symbol">🤟</div>
+                    <div class="visual-label">SIGN LANGUAGE<br><strong>MEETS AI</strong></div>
+                </div>
+                <div class="floating-card card-top">AI-Powered Learning</div>
+                <div class="floating-card card-bottom">Accessible Communication</div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="section-heading">
+                <span class="tag">OUR PLATFORM</span>
+                <h2>Communication without barriers</h2>
+                <p>Our planned tools will support sign language communication and learning.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">✍️</div>
+                    <h3>Text to Sign</h3>
+                    <p>Explore ways to translate written words and phrases into sign language resources.</p>
+                    <span class="feature-status">Development planned</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎙️</div>
+                    <h3>Speech to Sign</h3>
+                    <p>Work toward converting spoken communication into visual sign language support.</p>
+                    <span class="feature-status">Development planned</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📷</div>
+                    <h3>Sign Recognition</h3>
+                    <p>Explore camera-based AI recognition of signs and their meanings.</p>
+                    <span class="feature-status">AI research planned</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Sign Learning Hub</h3>
+                    <p>Build a growing learning space for Zimbabwean Sign Language vocabulary and practice.</p>
+                    <span class="feature-status">Development planned</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <span class="tag">OUR VISION</span>
+            <h2>Technology that brings people together.</h2>
+            <p>
+                SignAI Zimbabwe aims to combine artificial intelligence,
+                sign language resources and accessible digital experiences
+                to support a more inclusive society.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="brand">
+            <span class="brand-icon">S</span>
+            <span>SignAI <strong>Zimbabwe</strong></span>
+        </div>
+        <p>Building inclusive communication through AI.</p>
+        <small>SignAI Zimbabwe | Early Development Prototype</small>
+    </footer>
+</body>
+</html>
+'@ | Set-Content frontend\templates\index.html -Encoding UTF8

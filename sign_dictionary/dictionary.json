@@ -1,0 +1,59 @@
+
+[
+    {
+        "id": 1,
+        "word": "HELLO",
+        "category": "Greetings",
+        "description": "A greeting used to say hello to someone.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 2,
+        "word": "THANK YOU",
+        "category": "Greetings",
+        "description": "An expression of gratitude.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 3,
+        "word": "PLEASE",
+        "category": "Everyday Communication",
+        "description": "A polite expression used when making a request.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 4,
+        "word": "YES",
+        "category": "Everyday Communication",
+        "description": "An affirmative response.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 5,
+        "word": "NO",
+        "category": "Everyday Communication",
+        "description": "A negative response.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 6,
+        "word": "HELP",
+        "category": "Everyday Communication",
+        "description": "A request for assistance.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 7,
+        "word": "WATER",
+        "category": "Daily Needs",
+        "description": "A word related to drinking water.",
+        "status": "Demo entry - verified sign resource pending"
+    },
+    {
+        "id": 8,
+        "word": "FOOD",
+        "category": "Daily Needs",
+        "description": "A word related to food and meals.",
+        "status": "Demo entry - verified sign resource pending"
+    }
+]
