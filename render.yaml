@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: signai-zimbabwe
+    runtime: python
+    buildCommand: pip install -r render-requirements.txt
+    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
